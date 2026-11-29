@@ -1,0 +1,32 @@
+# 測試筆記與本機底本
+/wiki/**/TEST-*.md
+/raw/iliad-butler.txt
+/raw/odyssey-butler.txt
+/download_sources.sh
+
+# Obsidian 個人設定與第三方外掛
+/.obsidian/workspace*.json
+/.obsidian/community-plugins.json
+/.obsidian/plugins/
+
+# 備份、暫存與系統檔案
+*.bak
+*.zip
+*.tmp
+*.swp
+*~
+.DS_Store
+._*
+Thumbs.db
+
+# 本機憑證與金鑰
+.env
+.env.*
+.netrc
+.git-credentials
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "path:\"wiki/\" -file:TEST- -file:index -file:log",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"wiki/characters/\" [entity_class:human]",
+      "color": {
+        "a": 1,
+        "rgb": 5405893
+      }
+    },
+    {
+      "query": "path:\"wiki/characters/\" [entity_class:deity]",
+      "color": {
+        "a": 1,
+        "rgb": 9462253
+      }
+    },
+    {
+      "query": "path:\"wiki/events/\"",
+      "color": {
+        "a": 1,
+        "rgb": 1476477
+      }
+    },
+    {
+      "query": "path:\"wiki/locations/\"",
+      "color": {
+        "a": 1,
+        "rgb": 14263361
+      }
+    },
+    {
+      "query": "path:\"wiki/organizations/\"",
+      "color": {
+        "a": 1,
+        "rgb": 8688294
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1.4494370065169921,
+  "close": true
+}
